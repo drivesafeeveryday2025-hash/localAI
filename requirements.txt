@@ -1,0 +1,9 @@
+langchain
+langchain-huggingface
+langchain-chroma
+langchain-text-splitters
+torch
+transformers
+sentence-transformers
+accelerate
+streamlit
